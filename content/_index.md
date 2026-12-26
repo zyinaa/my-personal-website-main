@@ -7,8 +7,35 @@ sections:
     title: Biography
     username: admin
   id: about
-  
-  
+
+- block: news
+  id: news
+  content:
+    title: News
+    # Add new entries at the top. The text field supports Markdown.
+    items:
+      - period: October 2026
+        text: >-
+          Bin Liu, Zhengling Qi, and I released our preprint
+          [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
+          and the [accompanying code](https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems).
+      - period: 2026–2027
+        text: >-
+          I received the **Johanna M. Peters Endowed Graduate Fellowship** and the
+          **Dean’s Award** at The George Washington University.
+      - period: Fall 2026
+        text: >-
+          I joined GWU’s Department of Statistics as a **Graduate Instructional Assistant**
+          for STAT 2118 (Regression Analysis).
+      - period: Spring 2026
+        text: >-
+          I won **first place** in GWU’s Chest X-Ray Multilabel Classification Competition
+          with a DenseNet-121 model fine-tuned on NIH ChestX-ray14.
+      - period: Spring 2026
+        text: >-
+          I built [DermAI](https://github.com/zyinaa/DermAI), a research project that uses
+          a vision transformer to classify ten skin conditions. Explore the
+          [interactive demo](https://huggingface.co/spaces/zyinaa/DermAI).
 
 - block: contact
   content:

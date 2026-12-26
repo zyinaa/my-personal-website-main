@@ -1,0 +1,17 @@
+{{ with .wcBlock.content }}
+  <div class="row">
+    <div class="section-heading col-12 col-lg-4 mb-3 mb-lg-0">
+      <h1 class="mb-0">{{ .title }}</h1>
+    </div>
+    <div class="col-12 col-lg-8">
+      <ul class="news-list list-unstyled mb-0">
+        {{ range .items }}
+          <li>
+            <span class="news-period">{{ .period }}</span>
+            <div>{{ .text | markdownify }}</div>
+          </li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+{{ end }}
