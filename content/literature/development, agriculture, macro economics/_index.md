@@ -12,7 +12,7 @@ subtitle: list of literatures that I have viewed or currently viewing
 summary: My readings of macroeconomics topics include real estate problems, agrarian problems, urbanization and land issues.
 
 title: Development, agriculture, macro economics
-tags: ["Ecomomics", "Development", "China's economy", "Agriculture"]
+tags: ["Economics", "Development", "China's economy", "Agriculture"]
 weight: 10
 ---
 

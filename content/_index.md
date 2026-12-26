@@ -38,43 +38,26 @@ sections:
           and the [accompanying code](https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems).
 
 - block: contact
-  content:
-    address:
-      city: Washington D. C.
-      country: United States of America
-      country_code: US
-      region: US
-      street: The George Washington University
-    appointment_url: https://calendly.com
-    autolink: true
-    contact_links:
-    - icon: weixin
-      icon_pack: fab
-      link: uploads/wechat.jpg
-      name: DM Me
-
-    - icon: video
-      icon_pack: fas
-      link: https://zoom.us/j/3350440541
-      name: Zoom Me
-    #directions: Enter LSK building, Room 4049C on 4th floor
-    email: enoch.yin@gwmail.gwu.edu
-    form:
-      formspree:
-        id: null
-      netlify:
-        captcha: false
-      provider: netlify
-    office_hours:
-    - Monday 10:00 to 13:00
-    - Wednesday 09:00 to 10:00
-    phone: +1 (571)347 0428/ +852 6990 7864/ +86 181 63524285
-    subtitle: null
-    text: If you take interests in the research fields and my background, please contact me directly to have further talk. For any inquiries or questions, feel free to leave your messages and send me email.
-    title: Contact
-  design:
-    columns: "2"
   id: contact
+  content:
+    title: Contact
+    text: >-
+      For research inquiries and academic collaborations, please email me.
+      I am based in the Department of Statistics at The George Washington University.
+    email: enoch.yin@gwmail.gwu.edu
+    autolink: true
+    form:
+      provider: ''
+    address:
+      city: Washington, DC
+      country: United States
+    contact_links:
+      - icon: github
+        icon_pack: fab
+        link: https://github.com/zyinaa
+        name: GitHub
+  design:
+    columns: '2'
 title: null
 type: landing
 ---

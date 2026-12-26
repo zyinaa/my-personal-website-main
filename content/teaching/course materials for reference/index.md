@@ -10,7 +10,6 @@ lastMod: "2023-07-26T00:00:00Z"
 projects: []
 subtitle: My teaching experiences, tutorial materials, you can learn data analytical skills from basic to intermediate level
 summary: My teaching experiences, tutorial materials, you can learn data analytical skills from basic to intermediate level
-tags: []
 title: Tutorial materials
 tags: ["Teaching", "undergraduate", "postgraduate", "python", "statistics", "data analysis"]
 weight: 20

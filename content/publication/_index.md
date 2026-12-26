@@ -1,8 +1,7 @@
 ---
-cms_exclude: true
-header:
-  caption: ""
-  image: ""
 title: Publications
-view: 4
+layout: redirect
+redirect_to: /research/
+_build:
+  list: never
 ---
