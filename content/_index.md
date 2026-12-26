@@ -20,6 +20,11 @@ sections:
         text: >-
           Our paper [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
           has been **accepted to ICLR 2027**! Joint work with Bin Liu and Zhengling Qi.
+      - period: Spring 2027
+        emoji: "🏅"
+        text: >-
+          I was nominated for the **Lambert Graduate Stipend in Arts and Science**
+          in the Statistics program at The George Washington University for Spring 2027.
       - period: October 2026
         emoji: "📄"
         text: >-
