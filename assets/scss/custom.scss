@@ -23,6 +23,18 @@
     text-underline-offset: 0.15em;
   }
 
+  .news-icon {
+    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+    margin-right: 0.2em;
+  }
+
+  .news-featured {
+    padding: 1rem;
+    border-left: 3px solid #175ba1;
+    border-radius: 4px;
+    background: rgba(23, 91, 161, 0.06);
+  }
+
   @media (max-width: 767px) {
     font-size: 16px;
 
@@ -35,4 +47,9 @@
 
 .dark .news-list .news-period {
   color: #90caff;
+}
+
+.dark .news-list .news-featured {
+  border-left-color: #90caff;
+  background: rgba(144, 202, 255, 0.08);
 }
