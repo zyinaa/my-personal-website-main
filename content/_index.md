@@ -25,6 +25,11 @@ sections:
         text: >-
           I was nominated for the **Lambert Graduate Stipend in Arts and Science**
           in the Statistics program at The George Washington University for Spring 2027.
+      - period: 2026–2027
+        emoji: "🏅"
+        text: >-
+          I received the **Johanna M. Peters Endowed Graduate Fellowship** and the
+          **Dean’s Award** at The George Washington University.
       - period: October 2026
         emoji: "📄"
         text: >-
