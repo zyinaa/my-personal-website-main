@@ -1,6 +1,8 @@
 ---
 authors:
 - admin
+- Bin Liu
+- Zhengling Qi
 
 categories: []
 
@@ -14,9 +16,9 @@ lastMod: "2026-10-06T00:00:00Z"
 
 projects: []
 
-subtitle: Statistical stopping and output selection for self-evolving LLM systems
+subtitle: Accepted to ICLR 2027
 
-summary: Developing statistically principled stopping and output-selection methods for self-evolving large language model systems using sequential testing and change-point estimation.
+summary: "Accepted to ICLR 2027. Stopping and output selection for self-evolving LLM systems using sequential testing and change-point estimation."
 
 tags:
 - Research
@@ -28,10 +30,15 @@ tags:
 - AI Reliability
 - Efficient AI
 
+url_code: "https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems"
+
 url_pdf: "https://arxiv.org/pdf/2610.04756"
 
 title: When Is Enough Enough in Self-Evolving LLM Systems?
 ---
+
+**Accepted to ICLR 2027.** By Enoch Yin, Bin Liu, and Zhengling Qi.
+
 
 This research studies a fundamental problem in self-evolving large language model systems: **when should the system stop evolving, and which intermediate artifact should ultimately be selected as the output?**
 

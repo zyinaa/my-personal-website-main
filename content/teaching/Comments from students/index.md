@@ -9,7 +9,6 @@ image:
 lastMod: "2023-07-25T00:00:00Z"
 subtitle: My teaching experiences, comments from my students
 summary: My teaching experiences, comments from my students
-tags: []
 title: Comments from my students
 tags: ["Teaching", "undergraduate", "postgraduate", "python", "statistics"]
 weight: 30
@@ -21,7 +20,7 @@ What makes Enoch stand out as a TA is his preparation for every lab session. He'
 
 But Enoch isn't just a fantastic TA, he's also a cracking friend. He's always up for a chat, gets stuck into all kinds of business science activities, and he's pretty big on soccer too, keeping a cool balance between his studies and fitness. Honestly, I reckon most undergrads like me could take a leaf out of his book.
 
-> **LI, Weitao, Year 3 student, HKUST School of Business and Management, Major in RMBI**
+> **HKUST undergraduate student, School of Business and Management**
 
 ------------------------------------------------------------------------
 
@@ -31,10 +30,10 @@ Enoch, as the TA for the Risk Management course was truly exceptional. He demons
 
 Moreover, his support on my stock model assignment was invaluable. Their insights and assistance helped me navigate through the complexities of the task, resulting in a more comprehensive and well-structured submission.
 
-> **QIAO Zheng, Year 3 student, HKUST School of Business and Management, Major in RMBI**
+> **HKUST undergraduate student, School of Business and Management**
 
 ------------------------------------------------------------------------
 
 Enoch has helped me solve many of my study and work problems. Enoch has very solid statistics as well as python skills, I've taken two courses taught by him and he explains obscure statistics very clearly and is good at citing examples to give us a deeper understanding of the points. In addition he is good at expanding the knowledge content so that I can connect my academic knowledge with industry skills..
 
-> **Kyle, Year 3 student, HKUST School of Business and Management**
+> **HKUST undergraduate student, School of Business and Management**

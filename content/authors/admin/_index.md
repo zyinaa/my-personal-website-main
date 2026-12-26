@@ -3,14 +3,14 @@ bio: My research interests lie at the intersection of artificial intelligence, s
 
 education:
   courses:
+  - course: M.S. in Statistics
+    institution: The George Washington University
+    year: Expected May 2027
   - course: B.Sc. in Mathematics
     institution: The Hong Kong University of Science and Technology
     year: 2021
-  - course: M.S. in Statistics
-    institution: The George Washington University
-    year: 2027
 
-email: ""
+email: enoch.yin@gwmail.gwu.edu
 
 first_name: Enoch
 highlight_name: true
@@ -28,34 +28,23 @@ last_name: YIN
 organizations:
 - name: The George Washington University
   url: https://statistics.columbian.gwu.edu/
-  role: M.S. Student in Statistics
+
+role: M.S. Student in Statistics
 
 social:
 - icon: envelope
   icon_pack: fas
-  link: /#contact
-
-- display:
-    header: true
-  icon: weixin
-  icon_pack: fab
-  label: Add me on WeChat
-  link: uploads/wechat.jpg
-
-#- icon: graduation-cap
-#  icon_pack: fas
-#  link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+  label: Email
+  link: mailto:enoch.yin@gwmail.gwu.edu
 
 - icon: github
   icon_pack: fab
+  label: GitHub
   link: https://github.com/zyinaa
-
-#- icon: linkedin
-#  icon_pack: fab
-#  link: https://www.linkedin.com/
 
 - icon: cv
   icon_pack: ai
+  label: Download CV
   link: uploads/resume.pdf
 
 status:
@@ -66,14 +55,10 @@ superuser: true
 title: Enoch YIN
 ---
 
-Hi, welcome to my homepage.
+I am an M.S. student in Statistics at The George Washington University, advised by Prof. Zhengling Qi. I study when self-evolving language models should stop iterating and how to select their output, using sequential testing and change-point estimation.
 
-I am currently an M.S. student in Statistics at The George Washington University, where I conduct research under the supervision of Prof. Zhengling Qi.
+My paper [When Is Enough Enough in Self-Evolving LLM Systems?](/research/rsi/), coauthored with Bin Liu and Zhengling Qi, has been accepted to **ICLR 2027**. More broadly, I am interested in reliable and efficient machine learning and adaptive AI systems.
 
-My research interests lie at the intersection of statistical machine learning and artificial intelligence, with a particular focus on large language models (LLMs), self-evolving AI systems, sequential inference, and change-point detection. I am especially interested in developing statistically principled methods to improve the reliability, efficiency, and adaptability of modern AI systems.
+I received my B.Sc. in Mathematics from HKUST and previously worked on financial time series and text analysis. I am preparing to pursue a Ph.D. in Statistics, Machine Learning, or related fields.
 
-Prior to joining GWU, I received my B.Sc. in Mathematics from the Hong Kong University of Science and Technology (HKUST). My previous research experience spans machine learning applications in financial markets, natural language processing, and statistical modeling.
-
-I am currently preparing to pursue a Ph.D. in Statistics, Machine Learning, or related fields.
-
-{style="text-align: justify;"}
+[Download CV](/uploads/resume.pdf) · [Email me](mailto:enoch.yin@gwmail.gwu.edu)

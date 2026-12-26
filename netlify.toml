@@ -15,3 +15,15 @@ command = 'hugo -F -b $DEPLOY_PRIME_URL'
 [context.production]
 [context.production.environment]
 HUGO_ENV = 'production'
+
+[[redirects]]
+from = "/publication"
+to = "/research/"
+status = 301
+force = true
+
+[[redirects]]
+from = "/publication/*"
+to = "/research/"
+status = 301
+force = true

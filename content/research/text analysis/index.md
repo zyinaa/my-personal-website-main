@@ -8,15 +8,12 @@ image:
   focal_point: ""
 lastMod: "2023-07-25T00:00:00Z"
 projects: []
-subtitle: This project is a cooperative project of HKUST ISOM department and HKU econ department.
-summary: This project is a cooperative project of HKUST ISOM department and HKU econ department.
-tags: []
-title: High-dimensional Neyman-Pearson Classification with Applications to Textual Data Analysis
+subtitle: Research assistant project at HKUST ISOM and HKU Economics
+summary: "Chinese social-media opinion analysis using topic modeling, sentiment scoring, and high-dimensional clustering."
+title: Chinese Social Media Opinion Analysis
 tags: ["Research", "sentiment analysis", "LDA", "machine learning", "statistics", "economics"]
 ---
 
-# 
+This project studied Chinese social-media opinions in collaboration with HKUST ISOM and HKU Economics.
 
-Apply methodologies including LDA in topic modeling, NLP sentiment analysis on dataset from weibo's KOLs to analyze their stance of view.
-
-Conduct literature review, assist in Data cleaning, processing, database searching and develop research ideology with the research fellows in weekly meeting
+I built an NLP pipeline for thousands of Weibo posts, combining text preprocessing, LDA topic modeling, sentiment scoring, and high-dimensional clustering to characterize opinion trends. My work also included literature review, data cleaning, and discussion of research methods in weekly meetings.
