@@ -15,17 +15,17 @@ sections:
     # Add new entries at the top. The text field supports Markdown.
     items:
       - period: December 2026
-        emoji: "🏅"
-        text: >-
-          I received the **Lambert Graduate Stipend in Arts and Science**
-          in the Statistics program at The George Washington University for Spring 2027.
-      - period: December 2026
         emoji: "🎉"
         featured: true
         text: >-
           Our paper [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
           has been **accepted to ICLR 2027**! Joint work with Bin Liu and Zhengling Qi.
           See you in San Francisco! 🌉
+      - period: December 2026
+        emoji: "🏅"
+        text: >-
+          I received the **Lambert Graduate Stipend in Arts and Science**
+          in the Statistics program at The George Washington University for Spring 2027.
       - period: October 2026
         emoji: "📄"
         text: >-
