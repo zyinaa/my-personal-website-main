@@ -14,10 +14,10 @@ sections:
     title: News
     # Add new entries at the top. The text field supports Markdown.
     items:
-      - period: Spring 2027
+      - period: December 2026
         emoji: "🏅"
         text: >-
-          I was nominated for the **Lambert Graduate Stipend in Arts and Science**
+          I received the **Lambert Graduate Stipend in Arts and Science**
           in the Statistics program at The George Washington University for Spring 2027.
       - period: December 2026
         emoji: "🎉"
