@@ -14,28 +14,33 @@ sections:
     title: News
     # Add new entries at the top. The text field supports Markdown.
     items:
-      - period: ICLR 2027
-        emoji: "🎉"
-        featured: true
-        text: >-
-          Our paper [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
-          has been **accepted to ICLR 2027**! Joint work with Bin Liu and Zhengling Qi.
       - period: Spring 2027
         emoji: "🏅"
         text: >-
           I was nominated for the **Lambert Graduate Stipend in Arts and Science**
           in the Statistics program at The George Washington University for Spring 2027.
-      - period: 2026–2027
-        emoji: "🏅"
+      - period: December 2026
+        emoji: "🎉"
+        featured: true
         text: >-
-          I received the **Johanna M. Peters Endowed Graduate Fellowship** and the
-          **Dean’s Award** at The George Washington University.
+          Our paper [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
+          has been **accepted to ICLR 2027**! Joint work with Bin Liu and Zhengling Qi.
+          See you in San Francisco! 🌉
       - period: October 2026
         emoji: "📄"
         text: >-
           Bin Liu, Zhengling Qi, and I released our preprint
           [When Is Enough Enough in Self-Evolving LLM Systems?](https://arxiv.org/abs/2610.04756)
           and the [accompanying code](https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems).
+      - period: July 2026
+        emoji: "🏅"
+        text: >-
+          I received the **Johanna M. Peters Endowed Graduate Fellowship**
+          at The George Washington University.
+      - period: January 2026
+        emoji: "🏅"
+        text: >-
+          I received the **Dean’s Award** at The George Washington University.
 
 - block: contact
   id: contact
