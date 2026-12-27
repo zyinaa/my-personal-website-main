@@ -23,6 +23,7 @@ sections:
           See you in San Francisco! 🌉
       - period: December 2026
         emoji: "🏅"
+        kind: award
         text: >-
           I received the **Lambert Graduate Stipend in Arts and Science**
           in the Statistics program at The George Washington University for Spring 2027.
@@ -34,11 +35,13 @@ sections:
           and the [accompanying code](https://github.com/zyinaa/When-Is-Enough-Enough-in-Self-Evolving-LLM-Systems).
       - period: July 2026
         emoji: "🏅"
+        kind: award
         text: >-
           I received the **Johanna M. Peters Endowed Graduate Fellowship**
           at The George Washington University.
       - period: January 2026
         emoji: "🏅"
+        kind: award
         text: >-
           I received the **Dean’s Award** at The George Washington University.
 

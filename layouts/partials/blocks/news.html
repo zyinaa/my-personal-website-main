@@ -6,7 +6,7 @@
     <div class="col-12 col-lg-8">
       <ul class="news-list list-unstyled mb-0">
         {{ range .items }}
-          <li{{ if .featured }} class="news-featured"{{ end }}>
+          <li class="news-item{{ if .featured }} news-featured{{ end }}{{ if eq .kind "award" }} news-award{{ end }}">
             <span class="news-period">{{ .period }}</span>
             <div>{{ with .emoji }}<span class="news-icon" aria-hidden="true">{{ . }}</span> {{ end }}{{ .text | markdownify }}</div>
           </li>

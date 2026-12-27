@@ -1,3 +1,15 @@
+#news .home-section-bg {
+  background-color: #fff;
+}
+
+#news {
+  color: #293441;
+}
+
+#news h1 {
+  color: #17324d;
+}
+
 .news-list {
   li {
     display: grid;
@@ -8,11 +20,11 @@
   li + li {
     margin-top: 1rem;
     padding-top: 1rem;
-    border-top: 1px solid rgba(125, 140, 155, 0.3);
+    border-top: 1px solid #dce4ec;
   }
 
   .news-period {
-    color: #175ba1;
+    color: #586575;
     font-size: 0.9em;
     font-weight: 700;
     line-height: 1.83;
@@ -32,7 +44,15 @@
     padding: 1rem;
     border-left: 3px solid #175ba1;
     border-radius: 4px;
-    background: rgba(23, 91, 161, 0.06);
+    background: #edf3f9;
+  }
+
+  .news-featured .news-period {
+    color: #175ba1;
+  }
+
+  .news-award .news-period {
+    color: #a36b19;
   }
 
   @media (max-width: 767px) {
@@ -45,13 +65,63 @@
   }
 }
 
+.dark #news .home-section-bg {
+  background-color: #23252f;
+}
+
+.dark #news {
+  color: #f8f8f2;
+}
+
+.dark #news h1 {
+  color: #f8f8f2;
+}
+
+.dark .news-list li + li {
+  border-top-color: #465364;
+}
+
 .dark .news-list .news-period {
+  color: #aebccc;
+}
+
+.dark .news-list .news-featured .news-period {
   color: #90caff;
+}
+
+.dark .news-list .news-award .news-period {
+  color: #e4b96a;
 }
 
 .dark .news-list .news-featured {
   border-left-color: #90caff;
   background: rgba(144, 202, 255, 0.08);
+}
+
+.article-style a,
+.news-list a,
+.wg-contact .fa-ul a {
+  color: #175ba1;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.article-style a:hover,
+.news-list a:hover,
+.wg-contact .fa-ul a:hover {
+  color: #17324d;
+}
+
+.dark .article-style a,
+.dark .news-list a,
+.dark .wg-contact .fa-ul a {
+  color: #90caff;
+}
+
+.dark .article-style a:hover,
+.dark .news-list a:hover,
+.dark .wg-contact .fa-ul a:hover {
+  color: #c6e3ff;
 }
 
 // Keep the biography readable and its contact links easy to activate.
